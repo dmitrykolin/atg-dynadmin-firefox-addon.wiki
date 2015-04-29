@@ -1,4 +1,4 @@
-# Welcome to the ATG Dyn-Admin Utils addon wiki!
+#![](https://github.com/dmitrykolin/atg-dynadmin-firefox-addon/blob/master/data/icon-dyn-admin-32.png) Welcome to the ATG Dyn-Admin Utils addon wiki!
 
 This Addon provide functionality to help you work with Repository pages in the Dyn Admin application.
 
