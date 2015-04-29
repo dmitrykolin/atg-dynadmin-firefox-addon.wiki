@@ -1,15 +1,15 @@
 #Demo
 
 1. Print item by Id
-example01-print-item-by-id.jpg
-example01-print-item-by-id-result.jpg
+![](https://github.com/dmitrykolin/atg-dynadmin-firefox-addon/tree/master/wiki/example01-print-item-by-id.jpg)
+![](https://github.com/dmitrykolin/atg-dynadmin-firefox-addon/tree/master/wiki/example01-print-item-by-id-result.jpg)
 
 2. Print item by url
-example02-print-item-by-url.jpg
-example02-print-item-by-url-result.jpg
+![](https://github.com/dmitrykolin/atg-dynadmin-firefox-addon/tree/master/wiki/example02-print-item-by-url.jpg)
+![](https://github.com/dmitrykolin/atg-dynadmin-firefox-addon/tree/master/wiki/example02-print-item-by-url-result.jpg)
 
 3. Query items
-example03-query-item.jpg
+![](https://github.com/dmitrykolin/atg-dynadmin-firefox-addon/tree/master/wiki/example03-query-item.jpg)
 
 4. RQL textarea extension
-example04-rql-extension.jpg
+![](https://github.com/dmitrykolin/atg-dynadmin-firefox-addon/tree/master/wiki/example04-rql-extension.jpg)
