@@ -1,7 +1,10 @@
 # Installation - Chrome
 
-step01-install.jpg
+### Step 1
+![](https://raw.githubusercontent.com/dmitrykolin/atg-dynadmin-firefox-addon/master/wiki/step01-install.jpg)
 
-step02-install-success.jpg
+### Step 2
+![](https://raw.githubusercontent.com/dmitrykolin/atg-dynadmin-firefox-addon/master/wiki/step02-install-success.jpg)
 
-step03-browse-to-repository.jpg
+### Step 3
+![](https://raw.githubusercontent.com/dmitrykolin/atg-dynadmin-firefox-addon/master/wiki/step03-browse-to-repository.jpg)
