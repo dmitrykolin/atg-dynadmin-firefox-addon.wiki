@@ -12,3 +12,7 @@ Currently you will get:
 [Chrome Extension](https://github.com/dmitrykolin/atg-dynadmin-firefox-addon/blob/master/atg-dynadmin-repository.crx?raw=true) will auto load to the dyn-admin pages
 
 [Firefox Extension](https://github.com/dmitrykolin/atg-dynadmin-firefox-addon/blob/master/atg-dynadmin-repository.xpi?raw=true) will load by hot-key
+
+**[[Demo]]**
+
+**[[Installation]]**
