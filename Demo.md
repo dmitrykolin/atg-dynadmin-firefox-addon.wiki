@@ -9,7 +9,7 @@
 ![](https://raw.githubusercontent.com/dmitrykolin/atg-dynadmin-firefox-addon/master/wiki/example02-print-item-by-url-result.jpg)
 
 3. Query items
-![](https://raw.githubusercontent.com/dmitrykolin/atg-dynadmin-firefox-addon/tree/master/wiki/example03-query-item.jpg)
+![](https://raw.githubusercontent.com/dmitrykolin/atg-dynadmin-firefox-addon/master/wiki/example03-query-item.jpg)
 
 4. RQL textarea extension
 ![](https://raw.githubusercontent.com/dmitrykolin/atg-dynadmin-firefox-addon/master/wiki/example04-rql-extension.jpg)
