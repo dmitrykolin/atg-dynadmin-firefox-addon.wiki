@@ -8,6 +8,7 @@ Currently you will get:
 * query items
 * add items
 * invalidate cache hot key
+* repository definition preview
 
 ![](https://raw.githubusercontent.com/dmitrykolin/atg-dynadmin-firefox-addon/master/data/screenshot.jpg)
 
