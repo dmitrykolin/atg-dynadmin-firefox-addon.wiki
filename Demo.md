@@ -19,3 +19,10 @@ Result:
 
 ## RQL textarea extension
 ![](https://raw.githubusercontent.com/dmitrykolin/atg-dynadmin-firefox-addon/master/wiki/example04-rql-extension.jpg)
+
+## Repository Definition Preview
+![](https://raw.githubusercontent.com/dmitrykolin/atg-dynadmin-firefox-addon/master/wiki/repostoryDefinitionPreview.jpg)
+
+Repository Definition Preview (View xml Part):
+
+![](https://raw.githubusercontent.com/dmitrykolin/atg-dynadmin-firefox-addon/master/wiki/repostoryDefinitionXMLPartPreview.jpg)
